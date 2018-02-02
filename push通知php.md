@@ -1,8 +1,9 @@
+````
 <?php
 $api_key  = "APIKEY";
 $base_url = "https://fcm.googleapis.com/fcm/send";
 
-// toに指定しているのはトピック名:testに対して一括送信するという意味
+// toに指定しているのはトピック名:kotoriに対して一括送信するという意味
 // 個別に送信したい場合はここに端末に割り振られたトークンIDを指定する
 $data = array(
      "to"           => "/topics/kotori"
@@ -24,3 +25,4 @@ $context = stream_context_create(array(
     )
 ));
 file_get_contents($base_url,false,$context);
+````
